@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة المشتريات - KAYAN STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>KAYAN STORE 🌸</h1>
+    <h2>سلة المشتريات 🛒</h2>
+</header>
+
+<main>
+    <div id="cart-products"></div>
+
+    <h3>الإجمالي: <span id="cart-total">0</span> جنيه</h3>
+    <button id="checkout-btn">إتمام الطلب 🛍️</button>
+    <div id="checkout-form" style="display: none;">
+    <h2>بيانات الطلب</h2>
+
+    <label>الاسم بالكامل:</label>
+<input type="text" id="customer-name" placeholder="اكتبي اسمك بالكامل">
+
+    <label>رقم التواصل:</label>
+<input type="tel" id="customer-phone" placeholder="أضيفي رقم التواصل">
+
+    <div style="display: flex; align-items: center; gap: 10px;">
+    <label for="customer-address">عنوان التوصيل:</label>
+    <textarea id="customer-address" placeholder="اكتبي العنوان" rows="2"></textarea>
+</div>
+
+ <h3>طريقة الاستلام والدفع</h3>
+
+    <select id="delivery-method">
+<option value="توصيل للبيت - الدفع كاش عند الاستلام">توصيل للبيت - الدفع كاش عند الاستلام 🏠</option>
+    <option value="استلام من المحل - الدفع كاش عند الاستلام">استلام من المحل - الدفع كاش عند الاستلام 🛍️</option>
+</select>
+
+    <button id="send-order">إرسال الطلب</button>
+</div>
+
+    <a href="index.html">العودة للتسوق</a>
+</main>
+<script type="module" src="supabase.js"></script>
+<script src="script.js"></script>
+<script type="module" src="cart-order.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم KAYAN STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>KAYAN STORE 🌸</h1>
+    <h2>لوحة تحكم صاحب المحل</h2>
+</header>
+
+<main>
+    <section class="admin-login">
+        <h2>تسجيل دخول صاحب المحل</h2>
+
+        <label>الإيميل:</label>
+<input type="email" id="admin-email" placeholder="إيميل صاحب المحل">
+        <label for="admin-password">كلمة المرور:</label>
+        <input
+            type="password"
+            id="admin-password"
+            placeholder="أدخل كلمة المرور"
+        >
+
+        <button id="login-btn">دخول</button>
+
+        <p id="login-message"></p>
+    </section>
+<section id="orders-section" style="display:none;">
+    <button id="logout-btn">تسجيل الخروج</button>
+    <button id="refresh-orders-btn">تحديث الطلبات 🔄</button>
+    <h2>طلبات العملاء 🌸</h2>
+    <div id="orders-list"></div>
+    <hr>
+<section id="categories-management">
+    <hr>
+    <h2>إدارة أقسام المتجر 🌸</h2>
+
+    <input
+        type="text"
+        id="category-name"
+        placeholder="اسم القسم الجديد"
+    >
+
+    <input
+        type="text"
+        id="category-emoji"
+        placeholder="رمز القسم مثل 🎀"
+    >
+
+    <button id="add-category-btn">إضافة قسم</button>
+
+    <div id="categories-list"></div>
+</section>
+    <section id="products-management">
+    <h2>إدارة منتجات المتجر 🌸</h2>
+
+    <input type="text" id="product-name" placeholder="اسم المنتج">
+
+    <textarea id="product-description" placeholder="وصف المنتج"></textarea>
+
+    <input type="number" id="product-price" placeholder="السعر">
+    <label for="product-image">صورة المنتج:</label>
+<input type="file" id="product-image" accept="image/*">
+
+   <label for="product-category">القسم:</label>
+<select id="product-category">
+    <option value="">اختاري القسم</option>
+</select>
+
+<label for="product-available">حالة المنتج:</label>
+<select id="product-available">
+    <option value="true">متاح ✅</option>
+    <option value="false">غير متاح ❌</option>
+</select>
+
+<button id="add-product-btn">إضافة المنتج</button>
+
+<div id="products-list"></div>
+
+<button id="add-product-btn">إضافة المنتج</button>
+
+    <div id="products-list"></div>
+    <hr>
+<section id="offers-management">
+    <h2>إدارة عروض كيان 🌸</h2>
+
+    <input type="text" id="offer-name" placeholder="اسم العرض">
+    <textarea id="offer-description" placeholder="وصف العرض"></textarea>
+    <input type="number" id="offer-price" placeholder="السعر الأصلي">
+    <input type="number" id="offer-discount-price" placeholder="السعر بعد الخصم">
+    <select id="offer-category">
+        <option value="">اختاري القسم</option>
+        <option value="makeup">المكياج</option>
+        <option value="perfumes">العطور</option>
+        <option value="accessories">الإكسسوارات</option>
+        <option value="bags">الشنط والبوكات</option>
+        <option value="cleaners">منظفات البيت</option>
+        <option value="girls-items">رفايع للبنات</option>
+        <option value="men">كيان للرجال</option>
+    </select>
+
+    <button id="add-offer-btn">إضافة العرض</button>
+    <div id="offers-list"></div>
+</section>
+</section>
+</section>
+</main>
+<script type="module" src="admin.js"></script>
+<script type="module" src="offers.js"></script>
+</body>
+</html>

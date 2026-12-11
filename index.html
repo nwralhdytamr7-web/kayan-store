@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAYAN STORE | متجر الكيان - كل اللي بتحبيه في مكان واحد</title>
+    <meta name="description" content="KAYAN STORE - كل اللي بتحبيه في مكان واحد. اكتشفي المكياج والعطور والشنط والإكسسوارات والهدايا والعروض بأجمل الأسعار.">
+<meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>KAYAN STORE</h1>
+        <p>كل اللي بتحبيه في مكان واحد</p>
+     
+<a href="cart.html" class="cart">
+    <span>🛒 السلة</span>
+    <span id="cart-count">0</span>
+</a>
+<div class="account-links">
+    <a href="signup.html">إنشاء حساب 👤</a>
+    <a href="login.html">تسجيل الدخول</a>
+</div>
+    </header>
+    <div id="user-account" style="display: none;">
+    <span id="user-name"></span>
+    <button id="logout-btn">تسجيل الخروج</button>
+</div>
+    <main>
+        <h2>أهلاً بيكي في KAYAN STORE 🌸</h2>
+<p>كل اللي بتحبيه وتحتاجيه هتلاقيه عندنا في مكان واحد</p>
+<p>تسوقي براحتك واكتشفي أحدث منتجاتنا وعروضنا</p>
+
+        <section class="categories">
+    <h2>تسوقي حسب القسم</h2>
+
+   <div class="category-container" id="category-container">
+
+    </div>
+</section>
+<section class="featured">
+    <h2>عروض مميزة من كيان 🛍️</h2>
+    <p>استمتعي بأجمل المنتجات وأحلى العروض والأسعار</p>
+    <div id="public-offers-container" class="product-container"></div>
+</section>
+<section class="store-info">
+    <h2>زورينا في محل الكيان 🌸</h2>
+    <p>
+        محافظة الدقهلية، مركز أجا، قرية أخطاب，
+        أمام مركز الشباب، بجوار محل النخيل.
+    </p>
+    <p>للطلب والاستفسار:</p>
+    <a href="https://wa.me/201117281710">
+        تواصلي معانا على واتساب
+    </a>
+</section>
+    </main>
+  
+    <script src="./script.js"></script>
+<section id="track-order">
+    <h2>تابعي طلبك</h2>
+
+    <input
+        type="text"
+        id="track-order-number"
+        placeholder="اكتبي رقم الطلب KAY-XXXXXXXX"
+    >
+
+    <input
+        type="tel"
+        id="track-phone"
+        placeholder="اكتبي رقم الموبايل"
+    >
+
+    <button id="track-order-button">تتبّع الطلب</button>
+
+    <p id="track-result"></p>
+</section>
+<script type="module" src="track-order.js"></script>
+<script type="module" src="categories.js"></script>
+<script type="module" src="products.js"></script>
+<script type="module" src="public-offers.js"></script>
+<script type="module" src="auth-state.js"></script>
+</body>
+</html>
